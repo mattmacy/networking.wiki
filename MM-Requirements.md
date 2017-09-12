@@ -1,0 +1,7 @@
+- Dynamically add VMDq style virtual interfaces to any port supporting additional queues with their own MAC filters
+- Dynamically add / remove tx | rx queues
+- Dynamically adjust number of tx | rx descriptors
+- Dynamically adjust which queues are bound to which cores / hyperthreads
+- Dynamically adjust per task rx | tx budgets (maximum number of packets received / transmitted before the task reschedules itself)
+- Switch from using tx interrupts to using callout to handle txd mmio write coalescing
+-  
