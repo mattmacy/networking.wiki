@@ -4,4 +4,4 @@
 - Dynamically adjust which queues are bound to which cores / hyperthreads
 - Dynamically adjust per task rx | tx budgets (maximum number of packets received / transmitted before the task reschedules itself)
 - Switch from using tx interrupts to using callout to handle txd mmio write coalescing
--  
+-  A common stats option using nvlist
