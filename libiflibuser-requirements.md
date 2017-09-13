@@ -1,7 +1,20 @@
 - Dynamically add VMDq style virtual interfaces to any port supporting additional queues with their own MAC filters
+  - Some sort of generic filter to queue mapping? (flow director etc)
+  - Do we want vlan stuff in here too?
 - Dynamically add / remove tx | rx queues
 - Dynamically adjust number of tx | rx descriptors
 - Dynamically adjust which queues are bound to which cores / hyperthreads
 - Dynamically adjust per task rx | tx budgets (maximum number of packets received / transmitted before the task reschedules itself)
 - Switch from using tx interrupts to using callout to handle txd mmio write coalescing
 -  A common stats option using nvlist
+- Dynamic RSS controls
+  - Key
+  - Type (fields)
+- NVRAM management
+- Firmware information/control
+- Flow control
+- Autoneg configuration (FEC, Duplex, Speed, Flow Control, etc)
+- VLAN configuration
+- Pretty much all the L2 stuff in ifconfig
+- Hardware encap/decap
+- PTP?  (IEEE standard 1588)  Does anyone care about this?
