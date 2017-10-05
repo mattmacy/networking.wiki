@@ -18,3 +18,4 @@
 - Pretty much all the L2 stuff in ifconfig
 - Hardware encap/decap
 - PTP?  (IEEE standard 1588)  Does anyone care about this?
+- vxlan offloads and such
